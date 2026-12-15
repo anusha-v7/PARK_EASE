@@ -383,6 +383,325 @@
           evIndices: []
         }
       ]
+    },
+    {
+      id: 'loc-jayanagar-residential',
+      name: 'Jayanagar 4th Block Residential Parking',
+      facilityType: 'Residential & Public Lot',
+      zone: 'Jayanagar – South Bengaluru',
+      address: '4th Block, Jayanagar, Bengaluru, Karnataka 560011',
+      distanceKm: 1.1,
+      lat: 12.9250,
+      lng: 77.5938,
+      pricePerHour: 1.5,
+      dailyMax: 8.0,
+      openTime: '06:00',
+      closeTime: '22:00',
+      is24Hours: false,
+      isOpen: true,
+      vehicleTypes: ['Car', 'SUV', 'Motorcycle'],
+      amenities: [
+        'Well-Lit Walkways',
+        '24/7 CCTV',
+        'Accessible Bays',
+        'Attendant on Duty'
+      ],
+      image: 'https://images.pexels.com/photos/29566909/pexels-photo-29566909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/29566909/pexels-photo-29566909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/29566893/pexels-photo-29566893.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/5083116/pexels-photo-5083116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'Organized residential and public parking lot serving Jayanagar 4th Block shopping complex and surrounding neighborhood streets.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Block A — Shopping Complex',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [1, 3, 6, 8, 11, 14],
+          reservedIndices: [4, 12],
+          evIndices: []
+        },
+        {
+          code: 'B',
+          name: 'Block B — Residential Lane',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [2, 5, 9, 15],
+          reservedIndices: [7],
+          evIndices: []
+        }
+      ]
+    },
+    {
+      id: 'loc-malleshwaram-street',
+      name: 'Malleshwaram 8th Cross Public Parking',
+      facilityType: 'Street-Side Organized Lot',
+      zone: 'Malleshwaram – West Bengaluru',
+      address: '8th Cross, Malleshwaram, Bengaluru, Karnataka 560003',
+      distanceKm: 1.7,
+      lat: 13.0035,
+      lng: 77.5709,
+      pricePerHour: 1.5,
+      dailyMax: 8.0,
+      openTime: '06:00',
+      closeTime: '22:00',
+      is24Hours: false,
+      isOpen: true,
+      vehicleTypes: ['Car', 'Motorcycle'],
+      amenities: [
+        'Attendant on Duty',
+        'Well-Lit Walkways',
+        '24/7 CCTV'
+      ],
+      image: 'https://images.pexels.com/photos/36569207/pexels-photo-36569207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/36569207/pexels-photo-36569207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/29566903/pexels-photo-29566903.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/39556031/pexels-photo-39556031.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'Street-side organized parking along Malleshwaram 8th Cross, convenient for the flower market, local temples, and shopping street visitors.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Cross Lane A',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [1, 2, 5, 7, 10, 13],
+          reservedIndices: [6],
+          evIndices: []
+        },
+        {
+          code: 'B',
+          name: 'Cross Lane B',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [3, 8, 12, 16],
+          reservedIndices: [9, 14],
+          evIndices: []
+        }
+      ]
+    },
+    {
+      id: 'loc-yeshwanthpur-plaza',
+      name: 'Yeshwanthpur Metro Plaza Parking',
+      facilityType: 'Multi-Level Garage',
+      zone: 'Yeshwanthpur – North-West Bengaluru',
+      address: 'Tumkur Road, Yeshwanthpur, Bengaluru, Karnataka 560022',
+      distanceKm: 2.6,
+      lat: 13.0284,
+      lng: 77.5530,
+      pricePerHour: 3.0,
+      dailyMax: 16.0,
+      openTime: '05:00',
+      closeTime: '23:30',
+      is24Hours: false,
+      isOpen: true,
+      vehicleTypes: ['Car', 'SUV', 'EV', 'Motorcycle'],
+      amenities: [
+        'Direct Rail Access',
+        'EV Charging',
+        'Covered Bays',
+        'Elevator Access',
+        '24/7 CCTV'
+      ],
+      image: 'https://images.pexels.com/photos/6136873/pexels-photo-6136873.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/6136873/pexels-photo-6136873.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/17082528/pexels-photo-17082528.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'Multi-level parking plaza beside Yeshwanthpur railway and metro interchange on Tumkur Road, ideal for rail commuters and long-stay parking.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Level 1 — Metro Access',
+          level: 'L1',
+          covered: true,
+          count: 18,
+          occupiedIndices: [1, 4, 6, 9, 12, 15],
+          reservedIndices: [2, 10],
+          evIndices: [5, 14]
+        },
+        {
+          code: 'B',
+          name: 'Level 2 — Long Stay',
+          level: 'L2',
+          covered: true,
+          count: 12,
+          occupiedIndices: [2, 5, 8, 11],
+          reservedIndices: [4],
+          evIndices: []
+        }
+      ]
+    },
+    {
+      id: 'loc-hebbal-flyover',
+      name: 'Hebbal Flyover Junction Parking',
+      facilityType: 'Covered Canopy Lot',
+      zone: 'Hebbal – North Bengaluru',
+      address: 'Bellary Road, Hebbal, Bengaluru, Karnataka 560024',
+      distanceKm: 3.1,
+      lat: 13.0358,
+      lng: 77.5970,
+      pricePerHour: 2.0,
+      dailyMax: 11.0,
+      openTime: '00:00',
+      closeTime: '23:59',
+      is24Hours: true,
+      isOpen: true,
+      vehicleTypes: ['Car', 'SUV', 'Motorcycle'],
+      amenities: [
+        'Weather Canopies',
+        '24/7 CCTV',
+        'Automated Gate',
+        'Airport Shuttle Stop'
+      ],
+      image: 'https://images.pexels.com/photos/29566896/pexels-photo-29566896.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/29566896/pexels-photo-29566896.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/29566897/pexels-photo-29566897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/14833543/pexels-photo-14833543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'High-throughput covered parking at the Hebbal flyover junction on Bellary Road, popular with airport-bound commuters and tech park shuttles.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Canopy Row A',
+          level: 'Ground',
+          covered: true,
+          count: 18,
+          occupiedIndices: [2, 4, 7, 11, 15],
+          reservedIndices: [5],
+          evIndices: []
+        },
+        {
+          code: 'B',
+          name: 'Canopy Row B',
+          level: 'Ground',
+          covered: true,
+          count: 18,
+          occupiedIndices: [1, 6, 9, 14],
+          reservedIndices: [10],
+          evIndices: []
+        }
+      ]
+    },
+    {
+      id: 'loc-marathahalli-street',
+      name: 'Marathahalli Market Street Parking',
+      facilityType: 'Street-Side Organized Lot',
+      zone: 'Marathahalli – East Bengaluru',
+      address: 'Outer Ring Road, Marathahalli, Bengaluru, Karnataka 560037',
+      distanceKm: 2.8,
+      lat: 12.9569,
+      lng: 77.7011,
+      pricePerHour: 2.0,
+      dailyMax: 10.0,
+      openTime: '06:00',
+      closeTime: '23:00',
+      is24Hours: false,
+      isOpen: true,
+      vehicleTypes: ['Car', 'SUV', 'Motorcycle'],
+      amenities: [
+        'Attendant on Duty',
+        'Well-Lit Walkways',
+        '24/7 CCTV',
+        'Accessible Bays'
+      ],
+      image: 'https://images.pexels.com/photos/17051850/pexels-photo-17051850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/17051850/pexels-photo-17051850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/36569207/pexels-photo-36569207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/29566909/pexels-photo-29566909.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'Organized street-side parking near Marathahalli market and Outer Ring Road, serving the bustling shopping lanes and nearby office clusters.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Market Row A',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [1, 3, 5, 8, 12, 16],
+          reservedIndices: [6],
+          evIndices: []
+        },
+        {
+          code: 'B',
+          name: 'Market Row B',
+          level: 'Ground',
+          covered: false,
+          count: 18,
+          occupiedIndices: [2, 7, 10, 15],
+          reservedIndices: [4, 13],
+          evIndices: []
+        }
+      ]
+    },
+    {
+      id: 'loc-rajajinagar-tower',
+      name: 'Rajajinagar Metro Tower Parking',
+      facilityType: 'Indoor Garage',
+      zone: 'Rajajinagar – West Bengaluru',
+      address: 'Dr Rajkumar Road, Rajajinagar, Bengaluru, Karnataka 560010',
+      distanceKm: 2.2,
+      lat: 12.9982,
+      lng: 77.5526,
+      pricePerHour: 2.5,
+      dailyMax: 14.0,
+      openTime: '06:00',
+      closeTime: '23:00',
+      is24Hours: false,
+      isOpen: true,
+      vehicleTypes: ['Car', 'SUV', 'EV'],
+      amenities: [
+        'Elevator Access',
+        'EV Charging',
+        'Security Desk',
+        'Covered Bays',
+        '24/7 CCTV'
+      ],
+      image: 'https://images.pexels.com/photos/4486743/pexels-photo-4486743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+      gallery: [
+        'https://images.pexels.com/photos/4486743/pexels-photo-4486743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/6915501/pexels-photo-6915501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/36259607/pexels-photo-36259607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
+      ],
+      description:
+        'Indoor garage tower on Dr Rajkumar Road serving Rajajinagar metro commuters, Orion Mall visitors, and nearby residential blocks.',
+      zoneConfigs: [
+        {
+          code: 'A',
+          name: 'Level 1 — Metro Access',
+          level: 'P1',
+          covered: true,
+          count: 18,
+          occupiedIndices: [1, 3, 6, 8, 11, 14, 17],
+          reservedIndices: [4, 12],
+          evIndices: [2, 9]
+        },
+        {
+          code: 'B',
+          name: 'Level 2 — Standard',
+          level: 'P2',
+          covered: true,
+          count: 12,
+          occupiedIndices: [2, 4, 7, 10],
+          reservedIndices: [5],
+          evIndices: []
+        }
+      ]
     }
   ];
 
