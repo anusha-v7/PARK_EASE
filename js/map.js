@@ -68,7 +68,7 @@
         const status = global.ParkEaseAPI.getAvailabilityStatus(loc);
         const icon = global.L.divIcon({
           className: 'custom-parking-pin',
-          html: `<div class="pin-bubble ${status.cssClass}">${loc.availableSlots} free · $${loc.pricePerHour.toFixed(2)}</div>`,
+          html: `<div class="pin-bubble ${status.cssClass}">${loc.availableSlots} free · ₹${loc.pricePerHour.toFixed(2)}</div>`,
           iconSize: [120, 30],
           iconAnchor: [60, 15]
         });
@@ -79,7 +79,7 @@
 
         marker.bindPopup(`
           <div style="min-width:210px;font-family:var(--font-sans);">
-            <div style="font-size:0.72rem;font-weight:700;color:#b45309;margin-bottom:2px;">DEMO LOCATION</div>
+            <div style="font-size:0.72rem;font-weight:700;color:#b45309;margin-bottom:2px;">BENGALURU · KARNATAKA</div>
             <strong style="font-size:0.95rem;color:#0f172a;display:block;margin-bottom:4px;">${global.ParkEaseUI.escapeHtml(loc.name)}</strong>
             <div style="font-size:0.82rem;color:#475569;margin-bottom:6px;">${global.ParkEaseUI.escapeHtml(loc.address)}</div>
             <div style="font-size:0.84rem;font-weight:700;color:#15803d;margin-bottom:8px;">
