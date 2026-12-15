@@ -23,7 +23,7 @@
   }
 
   function formatCurrency(amount) {
-    return `₹${Number(amount).toFixed(2)}`;
+    return `$${Number(amount).toFixed(2)}`;
   }
 
   function buildGoogleMapsUrl(location) {
