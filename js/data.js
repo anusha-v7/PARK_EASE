@@ -18,6 +18,7 @@
     total_spaces: 14250,
     available_spaces: 4680,
     registered_users: 38420,
+    city: 'Bengaluru, Karnataka, India',
     is_demo: true
   };
 
@@ -46,17 +47,17 @@
     }
   ];
 
-  /* 2. ParkingLocations */
+  /* 2. ParkingLocations — Bengaluru, Karnataka, India */
   const PARKING_LOCATIONS = [
     {
       id: 'loc-central-plaza',
-      name: 'Central Plaza Multi-Level Garage',
+      name: 'MG Road Central Multi-Level Garage',
       facilityType: 'Multi-Level Garage',
-      zone: 'Downtown Core',
-      address: '210 N Harborview Blvd, Demo Metro District',
+      zone: 'MG Road – Central Bengaluru',
+      address: 'MG Road, Bengaluru, Karnataka 560001',
       distanceKm: 0.6,
-      lat: 41.8858,
-      lng: -87.6242,
+      lat: 12.9756,
+      lng: 77.6068,
       pricePerHour: 4.5,
       dailyMax: 24.0,
       openTime: '00:00',
@@ -72,14 +73,14 @@
         'Automated Gate',
         'Accessible Bays'
       ],
-      image: 'assets/images/parking-building-2.jpg',
+      image: 'https://images.pexels.com/photos/15216662/pexels-photo-15216662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/parking-building-2.jpg',
-        'assets/images/parking-indoor-1.jpg',
-        'assets/images/hero-parking.jpg'
+        'https://images.pexels.com/photos/15216662/pexels-photo-15216662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/13228282/pexels-photo-13228282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'Flagship 6-level public parking structure situated in the Downtown Core (demonstration facility). Features wide turning lanes, LED bay guidance, and rapid pedestrian access to commercial plazas.',
+        'Flagship multi-level public parking structure in the heart of Central Bengaluru on MG Road. Features wide turning lanes, LED bay guidance, and rapid pedestrian access to the MG Road commercial plaza and Metro station.',
       zoneConfigs: [
         {
           code: 'A',
@@ -115,13 +116,13 @@
     },
     {
       id: 'loc-tech-ev-deck',
-      name: 'Innovation District Smart EV Deck',
+      name: 'Brigade Road Smart EV Deck',
       facilityType: 'Underground Smart Deck',
-      zone: 'Tech District',
-      address: '480 Innovation Pkwy, Demo Metro District',
+      zone: 'Brigade Road – Central Bengaluru',
+      address: 'Brigade Road, Bengaluru, Karnataka 560001',
       distanceKm: 1.4,
-      lat: 41.8912,
-      lng: -87.6328,
+      lat: 12.9686,
+      lng: 77.6068,
       pricePerHour: 5.0,
       dailyMax: 28.0,
       openTime: '05:30',
@@ -136,14 +137,14 @@
         'Covered Bays',
         'License Plate Recognition'
       ],
-      image: 'assets/images/parking-indoor-1.jpg',
+      image: 'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/parking-indoor-1.jpg',
-        'assets/images/hero-parking.jpg',
-        'assets/images/parking-building-2.jpg'
+        'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/15216662/pexels-photo-15216662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/13228282/pexels-photo-13228282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'Modern underground smart parking deck equipped with numbered bay guidance and dedicated Level 2 EV charging bays (demonstration facility).',
+        'Modern underground smart parking deck near Brigade Road equipped with numbered bay guidance and dedicated Level 2 EV charging bays.',
       zoneConfigs: [
         {
           code: 'A',
@@ -169,13 +170,13 @@
     },
     {
       id: 'loc-metro-transit',
-      name: 'Metro North Park & Ride Plaza',
+      name: 'Indiranagar Park & Ride Plaza',
       facilityType: 'Outdoor Transit Lot',
-      zone: 'North Transit Hub',
-      address: '905 Railside Ave, Demo Metro District',
+      zone: 'Indiranagar – East Bengaluru',
+      address: '100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038',
       distanceKm: 2.3,
-      lat: 41.8975,
-      lng: -87.6195,
+      lat: 12.9719,
+      lng: 77.6412,
       pricePerHour: 2.5,
       dailyMax: 12.0,
       openTime: '00:00',
@@ -190,14 +191,14 @@
         'Well-Lit Walkways',
         'Accessible Bays'
       ],
-      image: 'assets/images/parking-outdoor-3.jpg',
+      image: 'https://images.pexels.com/photos/5083116/pexels-photo-5083116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/parking-outdoor-3.jpg',
-        'assets/images/parking-canopy-5.jpg',
-        'assets/images/hero-parking.jpg'
+        'https://images.pexels.com/photos/5083116/pexels-photo-5083116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/36569207/pexels-photo-36569207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/14833543/pexels-photo-14833543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'Expansive surface Park & Ride facility connected directly to commuter rail platforms, ideal for affordable full-day public parking (demonstration facility).',
+        'Expansive surface Park & Ride facility near Indiranagar Metro station, ideal for affordable full-day public parking along 100 Feet Road.',
       zoneConfigs: [
         {
           code: 'A',
@@ -223,13 +224,13 @@
     },
     {
       id: 'loc-harborfront',
-      name: 'Harborfront Waterfront Garage',
-      facilityType: 'Waterfront Parking Deck',
-      zone: 'Harborfront',
-      address: '120 Pier Promenade, Demo Metro District',
+      name: 'Koramangala Commercial Parking Deck',
+      facilityType: 'Commercial Parking Deck',
+      zone: 'Koramangala – South Bengaluru',
+      address: '80 Feet Road, Koramangala, Bengaluru, Karnataka 560034',
       distanceKm: 1.9,
-      lat: 41.8794,
-      lng: -87.6148,
+      lat: 12.9352,
+      lng: 77.6245,
       pricePerHour: 3.75,
       dailyMax: 20.0,
       openTime: '06:00',
@@ -244,14 +245,14 @@
         '24/7 CCTV',
         'Restrooms'
       ],
-      image: 'assets/images/parking-harbor-6.jpg',
+      image: 'https://images.pexels.com/photos/16551615/pexels-photo-16551615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/parking-harbor-6.jpg',
-        'assets/images/parking-building-2.jpg',
-        'assets/images/parking-indoor-1.jpg'
+        'https://images.pexels.com/photos/16551615/pexels-photo-16551615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/15216662/pexels-photo-15216662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'Public waterfront parking structure offering covered lower decks and an open-air rooftop deck overlooking the harbor promenade (demonstration facility).',
+        'Busy commercial parking structure serving Koramangala shopping and dining streets, offering covered lower decks and an open-air rooftop deck.',
       zoneConfigs: [
         {
           code: 'A',
@@ -277,13 +278,13 @@
     },
     {
       id: 'loc-civic-indoor',
-      name: 'Civic Center Underground Garage',
+      name: 'Whitefield Tech Park Underground Garage',
       facilityType: 'Indoor Garage',
-      zone: 'Civic Square',
-      address: '55 Municipal Plaza, Demo Metro District',
+      zone: 'Whitefield – East Bengaluru',
+      address: 'ITPL Main Road, Whitefield, Bengaluru, Karnataka 560066',
       distanceKm: 0.9,
-      lat: 41.8824,
-      lng: -87.6301,
+      lat: 12.9698,
+      lng: 77.7500,
       pricePerHour: 4.0,
       dailyMax: 22.0,
       openTime: '06:00',
@@ -298,14 +299,14 @@
         'Accessible Bays',
         'Contactless Exit'
       ],
-      image: 'assets/images/hero-parking.jpg',
+      image: 'https://images.pexels.com/photos/13228282/pexels-photo-13228282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/hero-parking.jpg',
-        'assets/images/parking-indoor-1.jpg',
-        'assets/images/parking-building-2.jpg'
+        'https://images.pexels.com/photos/13228282/pexels-photo-13228282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/388829/pexels-photo-388829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/11873083/pexels-photo-11873083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'Bright, well-ventilated indoor municipal parking facility serving city halls, public libraries, and auditorium visitors (demonstration facility).',
+        'Bright, well-ventilated indoor parking facility serving Whitefield tech park campuses, ITPL offices, and business visitors.',
       zoneConfigs: [
         {
           code: 'A',
@@ -331,13 +332,13 @@
     },
     {
       id: 'loc-express-canopy',
-      name: 'Westgate Express Covered Lot',
+      name: 'Electronic City Express Covered Lot',
       facilityType: 'Covered Canopy Lot',
-      zone: 'Westgate Corridor',
-      address: '1140 Westgate Terminal Rd, Demo Metro District',
+      zone: 'Electronic City – South Bengaluru',
+      address: 'Hosur Road, Electronic City, Bengaluru, Karnataka 560100',
       distanceKm: 3.4,
-      lat: 41.8879,
-      lng: -87.6442,
+      lat: 12.8452,
+      lng: 77.6602,
       pricePerHour: 2.0,
       dailyMax: 10.0,
       openTime: '00:00',
@@ -352,14 +353,14 @@
         'Oversized SUV Bays',
         'Automated Gate'
       ],
-      image: 'assets/images/parking-canopy-5.jpg',
+      image: 'https://images.pexels.com/photos/14833543/pexels-photo-14833543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
       gallery: [
-        'assets/images/parking-canopy-5.jpg',
-        'assets/images/parking-outdoor-3.jpg',
-        'assets/images/hero-parking.jpg'
+        'https://images.pexels.com/photos/14833543/pexels-photo-14833543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/5083116/pexels-photo-5083116.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+        'https://images.pexels.com/photos/15216662/pexels-photo-15216662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'
       ],
       description:
-        'High-capacity covered canopy parking lot designed for commuters and long-stay travelers seeking budget-friendly protection (demonstration facility).',
+        'High-capacity covered canopy parking lot on Hosur Road designed for Electronic City commuters and long-stay tech park employees seeking budget-friendly protection.',
       zoneConfigs: [
         {
           code: 'A',
