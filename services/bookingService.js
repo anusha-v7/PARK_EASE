@@ -184,6 +184,36 @@
         createdAt
       };
 
+      // Save booking to Supabase
+      const { error } = await global.supabaseClient
+        .from('bookings')
+        .insert({
+          booking_id: bookingRef,
+          user_id: userId,
+          location_id: String(loc.id),
+          location_name: loc.name,
+          slot_id: String(targetSlot.id),
+          slot_code: targetSlot.code,
+          driver_name: payload.driverName,
+          vehicle_type: payload.vehicleType || 'Car',
+          vehicle_number: normalizedPlate,
+          booking_date: entryDate,
+          start_time: startTime,
+          end_time: endTime,
+          duration_hours: durationHours,
+          total_amount: pricing.totalAmount,
+          booking_status: 'Confirmed',
+          payment_status: 'Pay at Facility (Demo)'
+        });
+
+      if (error) {
+        console.error('Supabase booking error:', error);
+        throw new Error(error.message);
+      }
+
+      console.log('Booking successfully saved to Supabase!');
+
+
       existingBookings.unshift(bookingRecord);
       core.writeStorage(core.STORAGE_KEYS.BOOKINGS, existingBookings.slice(0, 50));
 

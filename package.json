@@ -1,0 +1,21 @@
+{
+  "name": "parking",
+  "version": "1.0.0",
+  "description": "**ParkEase** is a modern, responsive Public Parking Management System web application designed to help commuters discover public parking facilities, inspect bay-level slot availability, view locations on an interactive map, launch Google Maps directions, reserve parking spaces, and manage their active reservations.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anusha-v7/PARK_EASE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anusha-v7/PARK_EASE/issues"
+  },
+  "homepage": "https://github.com/anusha-v7/PARK_EASE#readme"
+}
